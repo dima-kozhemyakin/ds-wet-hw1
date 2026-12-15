@@ -3,3 +3,7 @@
 a.out
 build/
 *.dSYM/
+# CLion / CMake
+cmake-build-*/
+.idea/
+.DS_Store
