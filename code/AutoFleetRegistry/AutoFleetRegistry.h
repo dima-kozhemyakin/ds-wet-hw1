@@ -1,13 +1,7 @@
 
-#include <string>
-#include <iostream>
+#pragma once
+#include "AVLtree.h"
 
-class AutoFleet {
-
+class AutoFleetRegistry{
+    AVLtree tree;
 };
-
-class Car: public AutoFleet {
-    int licensePlate;
-    std::string status;
-};
-
